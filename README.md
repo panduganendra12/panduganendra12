@@ -30,10 +30,6 @@ Temukan proyek, eksperimen kode, dan perjalanan belajar saya di sini.
 
 ---
 
-### 📊 Statistik GitHub
-![Statistik GitHub Saya](https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB_KAMU&show_icons=true&theme=radical)
-
----
-
 📬 **Kontak & Media Sosial**
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/zrukis_/?__pwa=1#u)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/Zrukis_)
+[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@zrukis0)
